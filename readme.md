@@ -13,7 +13,6 @@ A complete record of my **HTML5 learning module**, covering core web foundations
 | Lectures & Concepts | 7 | 7 | ✅ Completed |
 | Practice Assignments | 7 | 7 | ✅ Completed |
 | HTML-Only Projects | 10 | 10 | ✅ Completed & Reviewed |
-| HTML Interview Preparation | Ongoing | Pending | ⏳ Next Step |
 
 ---
 
@@ -23,11 +22,11 @@ A complete record of my **HTML5 learning module**, covering core web foundations
 | :---: | :--- | :--- | :--- |
 | 01 | **Basic Document Structure** | Internet, WWW, browsers, `<!DOCTYPE html>`, `<html>`, `<head>`, `<body>` | My First Web Page |
 | 02 | **Elements, Tags & Formatting** | Headings, paragraphs, attributes, `<strong>`, `<em>`, `<del>`, `<ins>`, `<mark>` | My Personal Info |
-| 03 | **Links, Images, Paths & Lists** | Anchor links, `mailto:`, `target="_blank"`, relative paths, `<img>`, `<ul>`, `<ol>`, `<dl>` | My Personal Website |
+| 03 | **Links, Images, Paths & Lists** | Anchor links, `mailto:`, `target="_blank"`, relative paths, `<img>`, `<ul>`, `<ol>`, `<dl>` | My Personal Webpage |
 | 04 | **HTML Tables & Forms** | `<thead>`, `<tbody>`, `<tfoot>`, `scope`, `colspan`, inputs, `<select>`, `<textarea>`, buttons | Student Registration & Results |
 | 05 | **Semantic HTML & Page Structure** | `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<aside>`, `<footer>` | Tech Academy — Semantic Website |
-| 06 | **Meta Tags, SEO, Accessibility & Iframes** | Viewport, meta description, SEO basics, `alt`, `<iframe>`, HTML entities (`&copy;`, `&reg;`) | Improve Tech Academy Info Page *(88/100)* |
-| 07 | **Multimedia & Advanced HTML5** | Audio, video, captions (`<track>`), `<svg>`, HTML-level `<canvas>` | Advanced HTML5 Learning Showcase |
+| 06 | **Meta Tags, SEO, Accessibility & Iframes** | Viewport, meta description, SEO basics, `alt`, `<iframe>`, HTML entities (`&copy;`, `&reg;`) | Tech Academy — SEO |
+| 07 | **Multimedia & Advanced HTML5** | Audio, video, captions (`<track>`), `<svg>`, HTML-level `<canvas>` | Multimedia & Advanced HTML5 |
 
 ---
 
@@ -37,12 +36,12 @@ All projects below were built using **pure HTML5 only** (zero CSS, zero JavaScri
 
 | \# | Project Name | Live Focus / Key Implementation | Score |
 | :---: | :--- | :--- | :---: |
-| 01 | **Personal Profile Page** | Core document structure, headings, bio, lists, and image | Reviewed |
-| 02 | **CV or Resume** | Structured resume layout with semantic formatting and sections | Reviewed |
-| 03 | **Tech Academy Website** | Multi-section academy site with navigation and content organization | Reviewed |
-| 04 | **Course Registration** | Interactive HTML form controls, labels, selects, and validation attributes | Reviewed |
-| 05 | **Student Result & Marks Sheet** | Structured data tables with headers, body, footer, and cell spanning | Reviewed |
-| 06 | **Recipe Book Website** | Ordered/unordered lists, descriptions, and structured content pages | Reviewed |
+| 01 | **Personal Profile Page** | Core document structure, headings, bio, lists, and image | **90 / 100** |
+| 02 | **CV or Resume** | Structured resume layout with semantic formatting and sections | **93 / 100** |
+| 03 | **Tech Academy Website** | Multi-section academy site with navigation and content organization | **89 / 100** |
+| 04 | **Course Registration** | Interactive HTML form controls, labels, selects, and validation attributes | **97 / 100** |
+| 05 | **Student Result & Marks Sheet** | Structured data tables with headers, body, footer, and cell spanning | **95 / 100** |
+| 06 | **Recipe Book Website** | Ordered/unordered lists, descriptions, and structured content pages | **88 / 100** |
 | 07 | **Travel & Tourism Website** *(Mahrus Travels)* | 4-page site (`index`, `locations`, `contact`, `about`), forms, external links | **82 / 100** |
 | 08 | **HTML Multimedia Gallery** *(MusicLover)* | 4-page site with `<audio>`, `<video>`, `poster`, `<track>` captions, and 7 inline `<svg>` shapes | **88 / 100** |
 | 09 | **Only Library Website** *(BookVerse)* | 5-page site with book catalogue, PDF links, lazy-loaded images, membership `<fieldset>` form | **91 / 100** |
@@ -80,32 +79,30 @@ All projects below were built using **pure HTML5 only** (zero CSS, zero JavaScri
 html-module/
 ├── README.md
 ├── lectures/
-│   ├── lecture-01-structure/
-│   ├── lecture-02-formatting/
-│   ├── lecture-03-links-images-lists/
-│   ├── lecture-04-tables-forms/
-│   ├── lecture-05-semantic-html/
-│   ├── lecture-06-meta-seo-accessibility/
-│   └── lecture-07-multimedia-advanced-html5/
+│   ├── Lecture01 - Basic Document Structure/
+│   ├── Lecture02 - HTML Elements, Tags, Attributes, Headings, Paragraphs & Text Formatting/
+│   ├── Lecture03 - Links, Images, Paths & Lists/
+│   ├── Lecture04 - HTML Tables & Forms/
+│   ├── Lecture05 - Semantic Html & Page Structure/
+│   ├── Lecture06 - Meta Tags, SEO Basics, Accessibility, Iframes, Entities/
+│   └── Lecture07 - Multimedia & Advanced HTML 5/
+├── assignments/
+│   ├── Assignment01 - My First Web Page/
+│   ├── Assignment02 - My Personal Info/
+│   ├── Assignment03 - My Personal Webpage/
+│   ├── Assignment04 - Student Registration & Results/
+│   ├── Assignment05 - Tech Academy — Semantic Website/
+│   ├── Assignment06 - Tech-Academy — SEO/
+│   └── Assignment07 - Multimedia & Advanced HTML5/
 └── projects/
-    ├── 01-personal-profile/
-    ├── 02-cv-resume/
-    ├── 03-tech-academy/
-    ├── 04-course-registration/
-    ├── 05-student-result-marks-sheet/
-    ├── 06-recipe-book/
-    ├── 07-travel-tourism-mahrus-travels/
-    ├── 08-multimedia-gallery-musiclover/
-    ├── 09-library-bookverse/
-    └── 10-education-website-ma-digital-academy/
+    ├── Project 01 - Personal Profile Page/
+    ├── Project 02 - CV or Resume/
+    ├── Project 03 - Tech Academy Webpage/
+    ├── Project 04 - Course Registration/
+    ├── Project 05 - Student Result & Marks Sheet/
+    ├── Project 06 - Recipe Book Website/
+    ├── Project 07 - Travel & Tourism Website/
+    ├── Project 08 - HTML Multimedia Gallery/
+    ├── Project 09 - Online Library Website/
+    └── Project 10 - Complete Education Website/
 ```
-
----
-
-## What's Next?
-
-1. **HTML Interview Questions & Preparation** (final milestone before leaving the HTML module)
-2. **CSS Module** — 21 lectures, 30 HTML+CSS projects *(no JavaScript)*, and CSS interview prep
-3. **JavaScript Module** — 30 lectures, 45 HTML+CSS+JS projects *(no frameworks)*, and JS interview prep
-4. **Bootstrap** — 10 projects *(5 with JavaScript)* and interview prep
-5. **ReactJS** — 20 projects and interview prep
