@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+</head>
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form action="/register" method="post">
+
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name"
+               required minlength="3">
+
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password"
+               name="password" required minlength="8" maxlength="20">
+
+        <br><br>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob">
+
+        <br><br>
+
+        <p>Study Mode:</p>
+
+        <label>
+            <input type="radio" name="mode" value="online">
+            Online
+        </label>
+
+        <label>
+            <input type="radio" name="mode" value="onsite">
+            On-site
+        </label>
+
+        <p>Technologies:</p>
+
+        <label>
+            <input type="checkbox" name="skills" value="html">
+            HTML
+        </label>
+
+        <label>
+            <input type="checkbox" name="skills" value="css">
+            CSS
+        </label>
+
+        <br><br>
+
+        <label for="experience">Experience:</label>
+
+        <select id="experience" name="experience">
+            <option value="">Select Level</option>
+            <option value="beginner">Beginner</option>
+            <option value="intermediate">Intermediate</option>
+        </select>
+
+        <br><br>
+
+        <label for="message">Additional Information:</label>
+        <br>
+        <textarea id="message" name="message"
+                  rows="4"></textarea>
+
+        <br><br>
+
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+</body>
+</html>
