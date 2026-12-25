@@ -1,0 +1,197 @@
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            background-color: #f1f5f9;
+            color: #1e293b;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 25px;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #00000015;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2563eb;
+            margin-top: 0;
+        }
+
+        button {
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            padding: 10px 15px;
+        }
+
+        /* Task form */
+        .task-form {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .task-form input,
+        .task-form select {
+            min-width: 0;
+            flex: 1;
+            padding: 10px;
+            border: 1px solid #cbd5e1;
+            border-radius: 5px;
+            font: inherit;
+        }
+
+        .add-btn {
+            background-color: #2563eb;
+            color: white;
+        }
+
+        .add-btn:hover {
+            background-color: #1d4ed8;
+        }
+
+        /* Filter buttons */
+        .filters {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .filter-btn {
+            background-color: #e2e8f0;
+            color: #334155;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.selected {
+            background-color: #2563eb;
+            color: white;
+        }
+
+        /* Task list */
+        .task-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .task-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 15px 10px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .task-item:last-child {
+            border-bottom: none;
+        }
+
+        .task-checkbox {
+            width: 18px;
+            height: 18px;
+            accent-color: #2563eb;
+            cursor: pointer;
+        }
+
+        .task-title {
+            flex: 1;
+            font-weight: bold;
+            overflow-wrap: anywhere;
+        }
+
+        .priority {
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .low {
+            background-color: #dcfce7;
+            color: #166534;
+        }
+
+        .medium {
+            background-color: #fef3c7;
+            color: #92400e;
+        }
+
+        .high {
+            background-color: #fee2e2;
+            color: #991b1b;
+        }
+
+        .due-date {
+            font-size: 14px;
+            color: #475569;
+            white-space: nowrap;
+        }
+
+        .actions {
+            display: flex;
+            gap: 6px;
+        }
+
+        .edit-btn {
+            background-color: #2563eb;
+            color: white;
+        }
+
+        .delete-btn {
+            background-color: #dc2626;
+            color: white;
+        }
+
+        /* Completed tasks */
+        .task-checkbox:checked + .task-title {
+            text-decoration: line-through;
+            color: #64748b;
+        }
+
+        /* Responsive design */
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            .container {
+                margin: 10px auto;
+                padding: 15px;
+            }
+
+            .task-form {
+                flex-direction: column;
+            }
+
+            .task-form input,
+            .task-form select,
+            .add-btn {
+                width: 100%;
+            }
+
+            .task-item {
+                flex-wrap: wrap;
+            }
+
+            .task-title {
+                flex: 1 1 calc(100% - 35px);
+            }
+
+            .priority {
+                margin-left: 30px;
+            }
+
+            .actions {
+                margin-left: auto;
+            }
+        }
+    
